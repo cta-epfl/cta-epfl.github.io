@@ -1,8 +1,7 @@
 ---
-layout: post
+layout: page
 title:  "CTAO meetings at EPFL: December 2026"
-date:   2026-11-27 10:46:33 +0100
-categories: 
+permalink: /meeting/
 ---
 
 
